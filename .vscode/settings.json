@@ -1,0 +1,58 @@
+{
+    // ===== 🎨 Thème & Apparence =====
+    "workbench.colorTheme": "Tokyo Night",
+    "workbench.iconTheme": "vscode-icons",
+    "window.zoomLevel": 0,
+    "workbench.statusBar.visible": true,
+  
+    // ===== ✍️ Police & Texte =====
+    "editor.fontFamily": "JetBrains Mono, Fira Code, Consolas, 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 14,
+    "editor.lineHeight": 22,
+    "editor.letterSpacing": 0.5,
+  
+    // ===== 💡 Expérience d'édition =====
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "expand",
+    "editor.smoothScrolling": true,
+    "editor.minimap.enabled": false,
+    "editor.renderWhitespace": "none",
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": true,
+    "editor.formatOnPaste": false,
+    "editor.tabSize": 2,
+  
+    // ===== 🌈 Extensions graphiques =====
+    "errorLens.enabled": true,
+    "errorLens.gutterIconsEnabled": true,
+    "errorLens.fontWeight": "bold",
+    "errorLens.margin": "2ch",
+    "color-highlight.markerType": "underline",
+    "color-highlight.markRuler": true,
+  
+    // ===== 💻 Terminal intégré =====
+    "terminal.integrated.fontFamily": "monospace",
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorStyle": "underline",
+    "terminal.integrated.smoothScrolling": true,
+  
+    // ===== ⚙️ Divers =====
+    "files.autoSave": "afterDelay",
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "breadcrumbs.enabled": true,
+    "window.restoreWindows": "all",
+    "workbench.startupEditor": "none",
+    "security.workspace.trust.untrustedFiles": "open",
+  
+    // ===== 🧠 Code Intelligence =====
+    "typescript.suggest.autoImports": true,
+    "javascript.suggest.autoImports": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "eslint.validate": [ "javascript", "typescript", "typescriptreact", "javascriptreact" ],
+    "prettier.singleQuote": true,
+    "prettier.semi": true
+  }
