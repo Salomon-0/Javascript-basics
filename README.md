@@ -12,7 +12,7 @@ Il regroupe plusieurs exercices et mini-projets pour bien comprendre les **fonda
 - Opérateurs (arithmétiques, logiques, de comparaison)
 - Conditions (`if`, `else`, `switch`)
 - Fonctions (déclaration, expression, fléchées)
-- Tableaux et objets (méthodes de base : `push`, `map`, `filter`, `reduce`, etc.)
+- Tableaux et objets (méthodes de base :  `map`)
 - Manipulation du **DOM**
 - Async / Await et Fetch API
 
